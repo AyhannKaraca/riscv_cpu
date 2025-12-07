@@ -52,6 +52,5 @@ no_swap:
     # Align exit to 0x80001000 (if .text starts at 0x80000000
     # and assembler/linker places code accordingly)
     ################################################
-    .align 12
 exit:
     nop
